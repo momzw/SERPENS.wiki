@@ -45,8 +45,6 @@ Otherwise ejection will be independent of location on the source and the evapora
 These parameters define what species are present in the simulation and what their properties are.
 I suggest to work with only a single species, but SERPENS allows for the presence of multiple species at once.<br> 
 An entry to the file may look like this:
-> {"species1": {"name": "Na", "n_th": 0, "n_sp": 500, "mass_per_sec": 63095, "model_smyth_v_b": 950, "model_smyth_v_M": 15240, "lifetime": 240, "beta": 3.19, "shielded_lifetime": 10800}}
-
+> {"species1": {"name": "Na", "n_th": 0, "n_sp": 500, "mass_per_sec": 63095, "model_smyth_v_b": 950, "model_smyth_v_M": 15240, "lifetime": 240, "beta": 3.19, "shielded_lifetime": 10800}}<br>
 > {"species2": {...}}
-
 > ...
