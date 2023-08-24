@@ -12,7 +12,7 @@ Let's dive into each one of these keys:
 * **"moon"** (boolean):<br> 
 This determines if the simulation has an outgassing moon. If this value is set to _false_, SERPENS interprets it as if there was an outgassing planet instead of a moon. 
 * **"sim_advance"** (float):<br> 
-This value is the *fraction of an orbit* at which particles get added to the simulation. In the above setting, `"sim_advance": 0.01`, particles will get added to the system every 100th of an orbit. 
+This value is the **fraction of an orbit** at which particles get added to the simulation. In the above setting, `"sim_advance": 0.01`, particles will get added to the system every 100th of an orbit. 
 At the same time this determines how often SERPENS is going to save the state of the system. Not only do we add particles at each advance, but we also save and append the simulation to _archive.bin_ and _hash_library.pickle_ files. 
 If you want to save the state of the system very often, but not necessarily want to add many particles, we can reduce the number of particles added per advance (see further down below). 
 * **"num_sim_advances"** (int):<br>
