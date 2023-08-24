@@ -30,5 +30,21 @@ Please leave this value at _false_. It is WIP and aims to allow the user to simu
 In case of strong radiation pressure, it may be interesting to turn off radiative forces while particles remain hidden behind the planet. In order for this to have an effect, the involved species need to have their _beta_ parameter set. 
 
 ## Thermal Parameters
+These parameters define the behaviour of thermally evaporated particles.<br>
+An entry to the file may look like this:
+> {"thermal_evap_parameters": {"source_temp_max": 2703, "source_temp_min": 1609, "spherical_symm_ejection": true}}
+* **"source_temp_max"** (float):<br>
+This value is the maximum temperature of the outgassing source (generally surface-temperature). 
+* **"source_temp_min"** (float):<br>
+This value is the minimum temperature of the outgassing source (generally surface-temperature). 
+* **"spherical_symm_ejection"** (boolean):<br>
+If this value is set to _false_, a latitude- and longitude dependent model will be applied to interpolate between maximum and minimum temperature. 
+Otherwise ejection will be independent of location on the source and the evaporation temperature will be set as the mean between maximum and minimum. 
 
 ## Species
+These parameters define what species are present in the simulation and what their properties are.
+I suggest to work with only a single species, but SERPENS allows for the presence of multiple species at once.<br> 
+An entry to the file may look like this:
+> {"species1": {"name": "Na", "n_th": 0, "n_sp": 500, "mass_per_sec": 63095, "model_smyth_v_b": 950, "model_smyth_v_M": 15240, "lifetime": 240, "beta": 3.19, "shielded_lifetime": 10800}}
+> {"species2": {...}}
+> ...
