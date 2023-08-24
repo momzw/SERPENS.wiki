@@ -41,10 +41,28 @@ This value is the minimum temperature of the outgassing source (generally surfac
 If this value is set to _false_, a latitude- and longitude dependent model will be applied to interpolate between maximum and minimum temperature. 
 Otherwise ejection will be independent of location on the source and the evaporation temperature will be set as the mean between maximum and minimum. 
 
-## Species
+## Species Parameters
 These parameters define what species are present in the simulation and what their properties are.
 I suggest to work with only a single species, but SERPENS allows for the presence of multiple species at once.<br> 
 An entry to the file may look like this:
 > {"species1": {"name": "Na", "n_th": 0, "n_sp": 500, "mass_per_sec": 63095, "model_smyth_v_b": 950, "model_smyth_v_M": 15240, "lifetime": 240, "beta": 3.19, "shielded_lifetime": 10800}}<br>
 > {"species2": {"name": SO2, ...}}<br>
 > ...
+* **"name"** (str):<br>
+Once a species has been defined and implemented, we can access it by its chemical symbol. You can also add species with the same name, but different in at least one other parameter. 
+* **"n_th"** (int):<br>
+The number of particles that are generated through thermal evaporation at each advance.
+* **"n_sp"** (int):<br>
+The number of particles that are generated through sputtering at each advance. 
+* **"mass_per_sec"** (float):<br:
+Physical mass-loss rate of the sourcing planet/moon for this species. This value acts as a weight-factor for the simulation (super-)particles and is important for accurate density estimates. 
+* **"model_smyth_v_b"** (float):<br>
+Important **sputtering** velocity probability distribution parameter in units of m/s. It is a measure for the most-likely velocity a sputtered particle has. 
+* **"model_smyth_v_M"** (float):<br>
+Important **sputtering** velocity probability distribution parameter in units of m/s. It is a measure for the maximum achievable velocity during sputtering. 
+* **"lifetime"** (float):<br>
+The lifetime of the species in orbit in seconds. May also be thought of as the inverse reaction rate.
+* **"beta"** (float):<br>
+Radiation pressure beta defined as beta = Frad/Fgrav. A value >1 means radiative forces are more imporant than gravity. Significant for (Ultra-) Hot Jupiter systems. 
+* **"shielded_lifetime"** (float):<br>
+If _radiation_pressure_shield_ has been set to _true_ in the integration specifics, particles inside the shadow of the planet will have their lifetime increased to this value (in seconds). 
