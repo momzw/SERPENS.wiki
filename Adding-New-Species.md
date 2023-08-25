@@ -1,7 +1,7 @@
 It is likely that you will want to simulate a variety of species, many of which might be new to SERPENS.<br>
 However, in order to do so you need to edit the source code. I will guide you through the necessary steps on this page. 
 
-1. Edit **src/species.py**:<br>
+## Edit **src/species.py**:<br>
 The dictionary class variable _species_info_ contains information about the **mass-number** of the species and includes an associated **id**.
 Latter requires only adding 1 to the previous entry.<br>
 Let's add iron (Fe) to SERPENS!
@@ -27,7 +27,7 @@ class Species(SpeciesSpecifics):
 ```
 Iron has an atomic mass of 55.845u. As you can see, we only had to enter the chemical symbol, atomic mass and increase the previous id by one. 
 
-2. Edit **src/network.py**:<br>
+## Edit **src/network.py**:<br>
 The second step is to include a lifetime or chemical network for our new species. This is done by editing the **network.py** source file.<br>
 Let's again do this for iron, which we gave the id 12, and assume that its lifetime in our system is 10 hours. 
 ```
