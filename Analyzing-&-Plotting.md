@@ -1,0 +1,23 @@
+After you run a SERPENS simulation using a `SerpensSimulation` instance, you will need to create an instance of `SerpensAnalyzer` in order to view the results.<br>
+By plotting particle- and density maps of an (exo-)planetary system at different timesteps, SERPENS allows you to visualize the particle environment.
+This is the most direct way to get an idea about the timely evolution of the system and helps interpret results. 
+
+# SERPENS Analyzer
+In order to proceed with analyzing the results from your simulation, create an instance of the `SerpensAnalyzer`. It is the part of SERPENS, which is responsible for calculating densities using a Delaunay Field Density Estimator (DTFE).<br>
+Arguments for the Analyzer are 
+* **"save_output"** (boolean) (optional):<br>
+States whether plots should be saved or not. If set to _True_, SERPENS will create an _output_ subfolder (if not already present), which will contain additional folders created upon plot generation.<br>
+Default _False_. 
+* **"folder_name"** (str) (optional):<br>
+Name of the subfolder _output/**folder_name**/_ the plots will be saved in. If not provided, the folder will be named by a string containing the date and UTC time of execution.<br>
+Default _None_ (use UTC folder name). 
+* **"save_archive"** (boolean) (optional):<br> 
+States whether the currently present simulation archive should also be saved inside the output subfolders. This is important if you want to switch between different simulations or want to re-analyze the current simulation in a later point in time (your time, not the simulation time).<br>
+Default _False_.
+* **"reference_system"** (str) (optional):<br>
+This may either be _heliocentric_ or _geocentric_. In a heliocentric system, the planet's motion will be captured in the plots. This means that the planet will be at different positions on the plot depending on your chosen timestep. If you specify the reference system to be geocentric, the planet will be at the same position in all timesteps.<br>
+Default _"heliocentric"_.
+* **"r_cutoff"** (float) (optional):<br>
+If not 'None', all particles beyond a certain distance from the exoplanet (moon-source) or star (planet-source) will be removed from the plots. The unit is given in planetary radii (or stellar radii if no moon exists).<br>
+Default _None_.
+* **z_cutoff"** (float) (optional):<br>
