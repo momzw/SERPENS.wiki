@@ -25,3 +25,26 @@ If not 'None', all particles with a distance of _z_cutoff_ to the (exo-)planet's
 Default is _None_.
 * **"v_cutoff"** (float) (optional):<br>
 If not 'None', all particles with a velocity above the _v_cutoff_ threshold will be removed from the plots. The unit of _v_cutoff_ is m/s. 
+
+## Top-Down Plots
+One way to view the system is from a 90° angle to the orbital plane. This is achieved using the `top_down` function of the `SerpensAnalyzer`class.
+```
+sa = SerpensAnalyzer()
+sa.top_down(timestep=45)
+```
+Valid arguments for this function are 
+* **"timestep"** (int):<br>
+The timestep of the simulation at which to plot.
+* **"d"** (int) (optional):<br>
+The dimensionality of density calculation. Passing _d=2_ results in top-down line-of-sight density calculations 1/cm^2, whereas _d=3_ yields standard particle densities 1/cm^3.<br>
+Default is _3_. 
+* **"scatter"** (boolean) (optional):<br>
+States whether to plot a scatterplot. Keyword arguments may be passed to further specify the plot (see further below).<br>
+Default is _True_.
+* **"triplot"** (boolean) (optional):<br>
+States whether to plot a Delaunay Triplot. Keyword arguments may be passed to further specify the plot (see further below).<br>
+* **"show"** (boolean) (optional):<br>
+States whether to show the plot.<br>
+Note: If you want to save plots but not show them, you should set this argument to _False_ and `SerpensAnalyzer(save_output=True)`.
+
+
