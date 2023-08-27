@@ -32,7 +32,7 @@ One way to view the system is from a 90° angle to the orbital plane. This is ac
 sa = SerpensAnalyzer()
 sa.top_down(timestep=45)
 ```
-Valid arguments for this function are 
+Valid **arguments** for this function are 
 * **"timestep"** (int):<br>
 The timestep of the simulation at which to plot.
 * **"d"** (int) (optional):<br>
@@ -47,7 +47,7 @@ States whether to plot a Delaunay Triplot. Keyword arguments may be passed to fu
 States whether to show the plot.<br>
 Note: If you want to save plots but not show them, you should set this argument to _False_ and `SerpensAnalyzer(save_output=True)`.
 
-Valid keyword arguments are
+Valid **keyword arguments** are
 * **"lvlmin"** (float):<br>
 Minimum density to plot. Input is in log10: `lvlmin=-5`implies a minimum density of 10^-5 to be plotted.
 * **"lvlmax"** (float):<br>
