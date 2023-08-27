@@ -18,6 +18,10 @@ Default _False_.
 This may either be _heliocentric_ or _geocentric_. In a heliocentric system, the planet's motion will be captured in the plots. This means that the planet will be at different positions on the plot depending on your chosen timestep. If you specify the reference system to be geocentric, the planet will be at the same position in all timesteps.<br>
 Default _"heliocentric"_.
 * **"r_cutoff"** (float) (optional):<br>
-If not 'None', all particles beyond a certain distance from the exoplanet (moon-source) or star (planet-source) will be removed from the plots. The unit is given in planetary radii (or stellar radii if no moon exists).<br>
+If not 'None', all particles beyond a distance of _r_cutoff_ from the exoplanet (moon-source) or star (planet-source) will be removed from the plots. The unit of _r_cutoff_ is given in planetary radii (or stellar radii if no moon exists).<br>
 Default _None_.
-* **z_cutoff"** (float) (optional):<br>
+* **"z_cutoff"** (float) (optional):<br>
+If not 'None', all particles with a distance of _z_cutoff_ to the (exo-)planet's orbital plane will be removed from the plots. The unit of _z_cutoff_ is given in planetary radii (or stellar radii if no moon exists).<br>
+Default is _None_.
+* **"v_cutoff"** (float) (optional):<br>
+If not 'None', all particles with a velocity above the _v_cutoff_ threshold will be removed from the plots. The unit of _v_cutoff_ is m/s. 
