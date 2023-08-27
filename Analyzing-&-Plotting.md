@@ -47,4 +47,23 @@ States whether to plot a Delaunay Triplot. Keyword arguments may be passed to fu
 States whether to show the plot.<br>
 Note: If you want to save plots but not show them, you should set this argument to _False_ and `SerpensAnalyzer(save_output=True)`.
 
-
+Valid keyword arguments are
+* **"lvlmin"** (float):<br>
+Minimum density to plot. Input is in log10: `lvlmin=-5`implies a minimum density of 10^-5 to be plotted.
+* **"lvlmax"** (float):<br>
+Maximal density to plot. Input is in log10: `lvlmax=5` implies a maximum density of 10^5 to be plotted.
+* **"lim"** (float):<br> 
+Boundary of the plot in units of planetary radii, centered on the planet (units of stellar radii, centered on the star if no moon exists). 
+* **"celest_colors"** (list):<br>
+Colors of the celestial objects. List items get passed to _matplotlib_. The list can have length less than the number of celestial objects. Any object beyond the length of the list will be colored in yellow.<br>
+Default is _['yellow', 'sandybrown', 'yellow']_. 
+* **"show_planet"** (boolean):<br>
+States if the planet will be shown in the plot as a colored circle.<br>
+Default is _True_.
+* **"show_moon"** (boolean):<br>
+States if the moon (if present) will be shown in the plot as a colored circle.<br>
+Default is _True_.
+* **"colormap"** (matplotlib.colormap):<br>
+Colormap of scatterplots and colorbars. Color represents density.
+* **"trialpha"** (float):<br>
+Alpha-value (opacity) of the triplot. No effect if `triplot=False`.
