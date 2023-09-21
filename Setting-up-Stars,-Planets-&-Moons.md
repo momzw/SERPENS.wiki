@@ -5,7 +5,7 @@ In SERPENS you are able to define your own (exo-)planetary system with custom ce
 SERPENS provides a function that allows one to save a new celestial system to file using a dictionary. 
 Some systems are pre-defined in SERPENS and can be found inside the _resources/objects.txt_ file, including the Jovian system with its 4 Galilean moons. However, Saturn is currently not part of the "standard library" of SERPENS. Let's, therefore, add Saturn with its moons Titan and Enceladus to it using the _register_system_ function! <br>
 
-First, we need to collect all the parameters in a dictionary,
+First, we need to collect all the parameters in a dictionary for the system with an outgassing Enceladus,
 ```
 new_celest = {
     "SYSTEM-NAME": "SATURN",
@@ -30,7 +30,8 @@ new_celest = {
                   "a": 237948e3,
                   "e": 0.0047,
                   "r": 252e3,
-                  "primary": 'planet'
+                  "primary": 'planet',
+                  "source": True
                   }
         }
 ```
@@ -40,4 +41,7 @@ import register_objects
 
 register_system(new_celest)
 ```
-That's it!
+That's it! 
+**Note** that we always need one object labeled as a sourcing object (and not more than one). Even if you are not interested in simulating a sourcing object, we need to have this label somewhere in there. In case you don't want an outgassing object, simply set the number of particles generated per advance to zero in the setup of parameters. 
+
+## Accessing Objects from File
