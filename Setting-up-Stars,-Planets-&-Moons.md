@@ -3,4 +3,34 @@ In SERPENS you are able to define your own (exo-)planetary system with custom ce
 ## The '_register_system_' Function
 
 SERPENS provides a function that allows one to save a new celestial system to file using a dictionary. 
-Some systems are pre-defined in SERPENS and can be found inside the _resources/objects.txt_ file, including the Jovian system with its 4 Galilean moons.
+Some systems are pre-defined in SERPENS and can be found inside the _resources/objects.txt_ file, including the Jovian system with its 4 Galilean moons. However, Saturn is currently not part of the "standard library" of SERPENS. Let's, therefore, add Saturn with its moons Titan and Enceladus to it using the _register_system_ function! <br>
+
+First, we need to collect all the parameters in a dictionary:
+```
+new_celest = {
+    "SYSTEM-NAME": "SATURN",
+    "star": {"m": 1.988e30,
+             "r": 696340000
+             },
+    "Saturn": {"m": 1.898e27,
+               "a": 1.43353e12,
+               "e": 0.0565,
+               "inc": 0.02145,
+               "r": 58232000,
+               "primary": 'star',
+               },
+    "Titan": {"m": 1.345e23,
+              "a": 1221830e3,
+              "e": 0.0292,
+              "inc": 0.0029,
+              "r": 2574e3,
+              "primary": 'planet',
+              },
+    "Enceladus": {"m": 1.08e20,
+                  "a": 237948e3,
+                  "e": 0.0047,
+                  "r": 252e3,
+                  "primary": 'planet'
+                  }
+        }
+```
