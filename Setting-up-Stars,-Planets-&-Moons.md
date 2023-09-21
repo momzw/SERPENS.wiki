@@ -42,6 +42,6 @@ import register_objects
 register_system(new_celest)
 ```
 That's it! 
-**Note** that we always need one object labeled as a sourcing object (and not more than one). Even if you are not interested in simulating a sourcing object, we need to have this label somewhere in there. In case you don't want an outgassing object, simply set the number of particles generated per advance to zero in the setup of parameters. 
+**Note** that we always need one object labeled as a sourcing object (and not more than one). Even if you are not interested in simulating a sourcing object, we need to have this label somewhere in there. In case you don't want an outgassing object, simply set the number of particles generated per advance to zero in the [setup of parameters](https://github.com/momzw/SERPENS/wiki/Simulation-Parameters). 
 
 ## Accessing Objects from File
