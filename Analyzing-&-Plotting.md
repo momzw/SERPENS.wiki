@@ -10,7 +10,7 @@ States whether plots should be saved or not. If set to _True_, SERPENS will crea
 Default _False_. 
 * **"folder_name"** (str) (optional):<br>
 Name of the subfolder _output/**folder_name**/_ the plots will be saved in. If not provided, the folder will be named by a string containing the date and UTC time of execution.<br>
-Default _None_ (use UTC folder name). 
+Default _None_ (use UTC as folder name). 
 * **"save_archive"** (boolean) (optional):<br> 
 States whether the currently present simulation archive should also be saved inside the output subfolders. This is important if you want to switch between different simulations or want to re-analyze the current simulation in a later point in time (your time, not the simulation time).<br>
 Default _False_.
