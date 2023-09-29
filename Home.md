@@ -4,7 +4,7 @@ I appreciate every kind of feedback and try to follow up on feature requests.<br
 You can contact me at moritz.meyerzuwestram@unibe.ch .
 
 ## Starting a SERPENS Simulation
-SERPENS is a 3-D weighted Monte-Carlo particle simulation. Most of the work gets handled by the ´SerpensSimulation´ instance. After you have set up your [simulation parameters](https://github.com/momzw/SERPENS/wiki/Simulation-Parameters) (there are some default values set up when you download the repository) and defined the [gravitationally acting bodies](https://github.com/momzw/SERPENS/wiki/Setting-up-Stars,-Planets-&-Moons) (some are already implemented), you can start a simulation: 
+SERPENS is a 3-D weighted Monte-Carlo particle simulation. Most of the work gets handled by the `SerpensSimulation` instance. After you have set up your [simulation parameters](https://github.com/momzw/SERPENS/wiki/Simulation-Parameters) (there are some default values set up when you download the repository) and defined the [gravitationally acting bodies](https://github.com/momzw/SERPENS/wiki/Setting-up-Stars,-Planets-&-Moons) (some are already implemented), you can start a simulation: 
 ```
 from serpens_simulation import SerpensSimulation
 
