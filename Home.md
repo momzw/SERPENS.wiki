@@ -21,3 +21,7 @@ And to for the ´advance´ method:
 Number of advances. Corresponds to the number of times particles get created in the simulation. The duration of a single advance can be set in the [parameters](https://github.com/momzw/SERPENS/wiki/Simulation-Parameters).
 * "**save_freq**" (int):<br>
 At each _save_freq_ advance, SERPENS will save the simulation state for later analysis. Can significantly improve runtime if many particles are present in the simulation. 
+
+
+## Roadmap
+* Improve installation routine using [Docker](https://www.docker.com/).
