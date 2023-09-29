@@ -1,5 +1,5 @@
 It is likely that you will want to simulate a variety of species, many of which might be new to SERPENS.<br>
-However, in order to do so you need to edit the source code. I will guide you through the necessary steps on this page. 
+You can do so by editing some of the source code. I will guide you through the necessary steps on this page. 
 
 ## Edit **src/species.py**:<br>
 The dictionary class variable _species_info_ contains information about the **mass-number** of the species and includes an associated **id**.
