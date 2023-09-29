@@ -25,3 +25,6 @@ At each _save_freq_ advance, SERPENS will save the simulation state for later an
 
 ## Roadmap
 * Improve installation routine using [Docker](https://www.docker.com/).
+* Use the exoplanet.eu API to directly set up exoplanet systems by simply passing the name of the system. 
+* Create a simulation-combiner to allow for multi-source simulations.
+* ... 
