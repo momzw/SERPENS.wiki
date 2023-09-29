@@ -1,4 +1,4 @@
-After you run a SERPENS simulation using a `SerpensSimulation` instance, you will need to create an instance of `SerpensAnalyzer` in order to view the results.<br>
+After you run a SERPENS simulation using a `SerpensSimulation` instance, you need to create an instance of `SerpensAnalyzer` in order to view the results.<br>
 By plotting particle- and density maps of an (exo-)planetary system at different timesteps, SERPENS allows you to visualize the particle environment.
 This is the most direct way to get an idea about the timely evolution of the system and helps interpret results. 
 
