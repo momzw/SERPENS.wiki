@@ -1,4 +1,4 @@
-Parameters are saved inside a textfile, namely the _resources/input_parameteres.txt_. 
+Parameters are saved inside a `.json` file, namely the _resources/input_parameteres.json_. 
 You will find them saved as Python dictionaries.
 
 This page will guide you through all the parameters, their meaning and recommended values.
@@ -6,7 +6,16 @@ This page will guide you through all the parameters, their meaning and recommend
 ## Integration Specifics
 These parameters define how the simulation advances and what kind of circumstances we deal with.<br>
 An entry to the file may look like this:
-> {"integration_specifics": {"sim_advance": 0.01, "num_sim_advances": 200, "stop_at_steady_state": false, "gen_max": null, "r_max": 4, "random_walk": false, "radiation_pressure_shield": false}}
+> {
+    "INTEGRATION_SPECIFICS": {
+      "sim_advance": 0.01,
+      "num_sim_advances": 60,
+      "stop_at_steady_state": false,
+      "gen_max": null, "r_max": 4,
+      "random_walk": false,
+      "radiation_pressure_shield": false,
+      "fix_source_circular_orbit": true
+    },
 
 Let's dive into each one of these keys:
 * **"sim_advance"** (float):<br> 
