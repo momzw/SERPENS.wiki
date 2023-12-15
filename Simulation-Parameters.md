@@ -1,4 +1,4 @@
-Parameters are saved inside a `.json` file, namely the _resources/input_parameteres.json_. 
+Parameters are saved inside a `.json` file, namely the `resources/input_parameteres.json`. 
 You will find them saved as Python dictionaries.
 
 This page will guide you through all the parameters, their meaning and recommended values.
