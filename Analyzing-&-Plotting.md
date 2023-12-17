@@ -28,7 +28,7 @@ If not 'None', all particles with a velocity above the _v_cutoff_ threshold will
 
 ## Top-Down Plots
 One way to view the system is from a 90° angle to the orbital plane. This is achieved using the `top_down` function of the `SerpensAnalyzer`class.
-```
+```Python
 sa = SerpensAnalyzer()
 sa.top_down(timestep=45)
 ```
