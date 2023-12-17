@@ -19,11 +19,10 @@ An entry to the file may look like this:
     },
 ```
 
-```
 > Some important information
 >
 {style="warning"}
-```
+
 
 Let's dive into each one of these keys:
 * **"sim_advance"** (float):<br> 
