@@ -19,11 +19,10 @@ An entry to the file may look like this:
     },
 ```
 
-
-
-| Key            | Type  | Description                                                                                | Example                                                                                |
-| `sim_advance`  | float | This value is the **fraction of an orbit** at which particles get added to the simulation. | `"sim_advance": 0.01`, particles will get added to the system every 100th of an orbit. |
-
+| Key                  | Type  | Description                                                                                                                                      | Example                                                                                |
+|----------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| `sim_advance`        | float | This value is the **fraction of an orbit** at which particles get added to the simulation.                                                       | `"sim_advance": 0.01`, particles will get added to the system every 100th of an orbit. |
+| `"num_sim_advances"` | int   | Default number of advances the simulation will run in the `SerpensScheduler`. Necessary argument for the `SerpensSimulation` `advance` function. | `"num_sim_advances": 60`, 60 simulation advances.                                      |
 
 
 Let's dive into each one of these keys:
