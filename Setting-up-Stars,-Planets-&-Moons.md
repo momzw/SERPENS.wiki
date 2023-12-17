@@ -6,7 +6,8 @@ SERPENS provides a function that allows one to save a new celestial system to fi
 Some systems are pre-defined in SERPENS and can be found inside the _resources/objects.txt_ file, including the Jovian system with its 4 Galilean moons. However, Saturn is currently not part of the "standard library" of SERPENS. Let's, therefore, add Saturn with its moons Titan and Enceladus to it using the _register_system_ function! <br>
 
 First, we need to collect all the parameters in a dictionary for the system with an outgassing Enceladus,
-```
+
+```Python
 new_celest = {
     "SYSTEM-NAME": "SATURN",
     "star": {"m": 1.988e30,
