@@ -36,13 +36,13 @@ These parameters define the behaviour of thermally evaporated particles.<br>
 An entry to the file may look like this:
 
 ```JSON
-{
+ {
     "THERMAL_EVAP_PARAMETERS": {
       "source_temp_max": 2703,
       "source_temp_min": 1609,
       "spherical_symm_ejection": true
     }
-}
+ }
 ```
 
 * **"source_temp_max"** (float):<br>
