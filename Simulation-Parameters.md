@@ -34,7 +34,17 @@ An entry to the file may look like this:
 ## Thermal Parameters
 These parameters define the behaviour of thermally evaporated particles.<br>
 An entry to the file may look like this:
-> {"thermal_evap_parameters": {"source_temp_max": 2703, "source_temp_min": 1609, "spherical_symm_ejection": true}}
+
+```JSON
+{
+    "THERMAL_EVAP_PARAMETERS": {
+      "source_temp_max": 2703,
+      "source_temp_min": 1609,
+      "spherical_symm_ejection": true
+    }
+}
+```
+
 * **"source_temp_max"** (float):<br>
 This value is the maximum temperature of the outgassing source (generally surface-temperature). 
 * **"source_temp_min"** (float):<br>
