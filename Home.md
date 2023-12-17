@@ -15,7 +15,7 @@ ssim = SerpensSimulation(system="WASP-49")
 ssim.advance(number_of_simulation_advances)
 ```
 
-When run, the above will kick of a simulation of the WASP-49 exoplanet system as it has been set up in the [_resources/objects.txt_](https://github.com/momzw/SERPENS/wiki/Setting-up-Stars,-Planets-&-Moons) file with 50 advances. We distinguish between an _advance_ and a _timestep_: While an _advance_ is defined as a fraction of an orbit (the exact fraction can be set by the user) and responsible for the frequency of particle injection (at each advance particles get injected into the simulation), the _timestep_ is fixed and a parameter of the N-body numerical integration.<br>
+When run, the above will kick of a simulation of the WASP-49 exoplanet system as it has been set up in the [_resources/objects.json_](https://github.com/momzw/SERPENS/wiki/Setting-up-Stars,-Planets-&-Moons) file with 50 advances. We distinguish between an _advance_ and a _timestep_: While an _advance_ is defined as a fraction of an orbit (the exact fraction can be set by the user) and responsible for the frequency of particle injection (at each advance particles get injected into the simulation), the _timestep_ is fixed and a parameter of the N-body numerical integration.<br>
 There are only three relevant parameters for starting the simulation.<br>
 A single one for the ´SerpensSimulation´:
 * "**system**" (str):<br>
