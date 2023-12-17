@@ -92,21 +92,15 @@ An entry to the file may look like this:
 ]
 ```
 
-* **"name"** (str):<br>
-Once a species has been defined and implemented, we can access it by its chemical symbol. You can also add species with the same name, but different in at least one other parameter. 
-* **"n_th"** (int):<br>
-The number of particles that are generated through thermal evaporation at each advance.
-* **"n_sp"** (int):<br>
-The number of particles that are generated through sputtering at each advance. 
-* **"mass_per_sec"** (float):<br:
-Physical mass-loss rate of the sourcing planet/moon for this species. This value acts as a weight-factor for the simulation (super-)particles and is important for accurate density estimates. 
-* **"model_smyth_v_b"** (float):<br>
-Important **sputtering** velocity probability distribution parameter in units of m/s. It is a measure for the most-likely velocity a sputtered particle has. 
-* **"model_smyth_v_M"** (float):<br>
-Important **sputtering** velocity probability distribution parameter in units of m/s. It is a measure for the maximum achievable velocity during sputtering. 
-* **"lifetime"** (float):<br>
-The lifetime of the species in orbit in seconds. May also be thought of as the inverse reaction rate.
-* **"beta"** (float):<br>
-Radiation pressure beta defined as beta = Frad/Fgrav. A value >1 means radiative forces are more imporant than gravity. Significant for (Ultra-) Hot Jupiter systems. 
-* **"shielded_lifetime"** (float):<br>
-If _radiation_pressure_shield_ has been set to _true_ in the integration specifics, particles inside the shadow of the planet will have their lifetime increased to this value (in seconds). 
+
+| Key                   | Type  | Description                                                                                                                                                                                                                                  |
+|-----------------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `"name"`              | str   | Chemical symbol of the species.                                                                                                                                                                                                              |
+| `"n_th"`              | int   | Number of particles that are generated through thermal evaporation at each advance.                                                                                                                                                          |
+| `"n_sp"`              | int   | Number of particles that are generated through sputtering at each advance.                                                                                                                                                                   |
+| `"mass_per_sec"`      | float | Physical mass-loss rate of the sourcing planet/moon for this species. This value acts as a weight-factor for the simulation (super-)particles and is important for accurate density estimates.                                               |
+| `"sput_spec"`         | dict  | Sputtering parameters. Most important parameters are **model_smyth_v_b** and **model_smyth_v_M** which are measures for the most-likely particle velocity and maximum achievable velocity through sputtering, respectively. Units are in SI. |
+| `"lifetime"`          | float | Lifetime of the species in orbit in seconds. May also be thought of as the inverse reaction rate.                                                                                                                                            |
+| `"beta"`              | float | Radiation pressure beta defined as beta = F_rad/F_grav. A value > 1 means radiative forces are more imporant than gravity. Significant for (Ultra-) Hot Jupiter systems.                                                                     |
+| `"shielded_lifetime"` | float | If `"radiation_pressure_shield"` has been set to _True_ in the **integration specifics**, particles inside the shadow of the planet will have their lifetime increased to this value (in seconds).                                           |
+
