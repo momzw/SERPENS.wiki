@@ -57,9 +57,41 @@ An entry to the file may look like this:
 These parameters define what species are present in the simulation and what their properties are.
 I suggest to work with only a single species, but SERPENS allows for the presence of multiple species at once.<br> 
 An entry to the file may look like this:
-> {"species1": {"name": "Na", "n_th": 0, "n_sp": 500, "mass_per_sec": 63095, "model_smyth_v_b": 950, "model_smyth_v_M": 15240, "lifetime": 240, "beta": 3.19, "shielded_lifetime": 10800}}<br>
-> {"species2": {"name": SO2, ...}}<br>
-> ...
+
+```JSON
+[
+  {
+    "species1": {
+      "name": "Na",
+      "n_th": 0,
+      "n_sp": 200,
+      "mass_per_sec": 63095,
+      "sput_spec": {
+        "model_smyth_v_b": 950,
+        "model_smyth_v_M": 15240
+      },
+      "lifetime": 240,
+      "beta": 3.19,
+      "shielded_lifetime": 10800
+    }
+  },
+  {
+    "species2": {
+      "name": "SO2",
+      "n_th": 0,
+      "n_sp": 400,
+      "mass_per_sec": 10000,
+      "sput_spec": {
+        "model_smyth_v_b": 800,
+        "model_smyth_v_M": 14000
+      },
+      "lifetime": 800,
+      "beta": 2.0
+    }
+  }
+]
+```
+
 * **"name"** (str):<br>
 Once a species has been defined and implemented, we can access it by its chemical symbol. You can also add species with the same name, but different in at least one other parameter. 
 * **"n_th"** (int):<br>
