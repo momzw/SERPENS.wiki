@@ -41,17 +41,17 @@ An entry to the file may look like this:
       "source_temp_max": 2703,
       "source_temp_min": 1609,
       "spherical_symm_ejection": true
-    }
+    },
  }
 ```
 
-* **"source_temp_max"** (float):<br>
-This value is the maximum temperature of the outgassing source (generally surface-temperature). 
-* **"source_temp_min"** (float):<br>
-This value is the minimum temperature of the outgassing source (generally surface-temperature). 
-* **"spherical_symm_ejection"** (boolean):<br>
-If this value is set to _false_, a latitude- and longitude dependent model will be applied to interpolate between maximum and minimum temperature. 
-Otherwise ejection will be independent of location on the source and the evaporation temperature will be set as the mean between maximum and minimum. 
+| Key                          | Type  | Description                                                                                                                                                                                                                                                                          |
+|------------------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `"source_temp_max"`          | float | Maximum temperature of the outgassing source.                                                                                                                                                                                                                                        |
+| `"source_temp_min"`          | float | Minimum temperature of the outgassing source.                                                                                                                                                                                                                                        |
+| `"spherical_symm_ejection"`  | bool  | If `False`, a latitude- and longitude dependent model will be applied to interpolate between maximum and minimum temperature. Otherwise ejection will be independent of location on the source and the evaporation temperature will be set as the mean between maximum and minimum.  |
+
+
 
 ## Species Parameters
 These parameters define what species are present in the simulation and what their properties are.
