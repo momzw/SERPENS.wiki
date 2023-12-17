@@ -19,9 +19,10 @@ An entry to the file may look like this:
     },
 ```
 
-| Key           | Type  | Description                                                   | Example     |                                                                            
-|---------------|-------|---------------------------------------------------------------|-------------|
-| `sim_advance` | float | This value is the **fraction of an orbit** at which particles |             |
+| Key            | Type  | Description                                     | Example |
+|----------------|-------|-------------------------------------------------|---------|
+| `sim_advance`  | float | This value is the **fraction of an orbit**      |         |
+|                |       | at which particles get added to the simulation. |         |
 
 
 Let's dive into each one of these keys:
