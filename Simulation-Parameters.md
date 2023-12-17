@@ -29,7 +29,7 @@ An entry to the file may look like this:
 | `"radiation_pressure_shield"` | bool  | In case of strong radiation pressure, it may be interesting to turn off radiative forces while particles remain hidden behind the planet. In order for this to have an effect, the involved species need to have their _beta_ parameter set.        |                                                                                        |
 
 > [!NOTE]  
-> At the same time this determines how often SERPENS is going to save the state of the system. Not only do we add particles at each advance, > but we also have the option to save and append the simulation to _archive.bin_ and _hash_library.pickle_ files (depends on the `save_freq` > > parameter). If you want to save the state of the system very often, but not necessarily want to add many particles, we can reduce the number of particles added per advance (see further down below).
+> `"sim_advance"` also determines how often SERPENS saves the state of the system. Not only do we add particles at each advance, but we also have the option to save and append the simulation to _archive.bin_ and _hash_library.pickle_ files (depending on the `save_freq` parameter). If you want to save the state of the system very often, but not necessarily want to add many particles, we can reduce the number of particles added per advance (see further down below).
 
 ## Thermal Parameters
 These parameters define the behaviour of thermally evaporated particles.<br>
