@@ -5,7 +5,7 @@ You can do so by editing some of the source code. I will guide you through the n
 The dictionary class variable _species_info_ contains information about the **mass-number** of the species and includes an associated **id**.
 Latter requires only adding 1 to the previous entry.<br>
 Let's add iron (Fe) to SERPENS!
-```
+```Python
 class Species(SpeciesSpecifics):
 
     species_info = {
@@ -30,7 +30,7 @@ Iron has an atomic mass of 55.845u. As you can see, we only had to enter the che
 ## Edit **src/network.py**:<br>
 The second step is to include a lifetime or chemical network for our new species. This is done by editing the **network.py** source file.<br>
 Let's again do this for iron, which we gave the id 12, and assume that its lifetime in our system is 10 hours. 
-```
+```Python
 class Network:
 
     def __init__(self, id, e_scaling=1):
