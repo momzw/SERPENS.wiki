@@ -19,6 +19,11 @@ An entry to the file may look like this:
     },
 ```
 
+| Key           | Type  | Description                                                   | Example     |                                                                            
+|---------------|-------|---------------------------------------------------------------|-------------|
+| `sim_advance` | float | This value is the **fraction of an orbit** at which particles |             |
+
+
 Let's dive into each one of these keys:
 * `sim_advance` (float):<br> 
 This value is the **fraction of an orbit** at which particles get added to the simulation. In the above setting, `"sim_advance": 0.01`, particles will get added to the system every 100th of an orbit. 
