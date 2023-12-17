@@ -19,6 +19,8 @@ An entry to the file may look like this:
     },
 ```
 
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
 
 Let's dive into each one of these keys:
 * **"sim_advance"** (float):<br> 
