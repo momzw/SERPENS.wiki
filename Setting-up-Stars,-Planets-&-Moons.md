@@ -37,7 +37,7 @@ new_celest = {
         }
 ```
 and afterwards we can simply forward it to the function:
-```
+```Python
 import register_objects
 
 register_system(new_celest)
