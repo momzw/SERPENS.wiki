@@ -6,7 +6,7 @@ This page will guide you through all the parameters, their meaning and recommend
 ## Integration Specifics
 These parameters define how the simulation advances and what kind of circumstances we deal with.<br>
 An entry to the file may look like this:
-```
+```JSON
  {
     "INTEGRATION_SPECIFICS": {
       "sim_advance": 0.01,
