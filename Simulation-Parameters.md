@@ -20,7 +20,8 @@ An entry to the file may look like this:
 ```
 
 Let's dive into each one of these keys:
-* `sim_advance` (float):<br> 
+* ```JSON 
+sim_advance``` (float):<br> 
 This value is the **fraction of an orbit** at which particles get added to the simulation. In the above setting, `"sim_advance": 0.01`, particles will get added to the system every 100th of an orbit. 
 At the same time this determines how often SERPENS is going to save the state of the system. Not only do we add particles at each advance, but we also have the option to save and append the simulation to _archive.bin_ and _hash_library.pickle_ files (depends on the `save_freq` parameter). 
 If you want to save the state of the system very often, but not necessarily want to add many particles, we can reduce the number of particles added per advance (see further down below). 
