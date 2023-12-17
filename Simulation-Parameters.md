@@ -21,8 +21,8 @@ An entry to the file may look like this:
 
 | Key            | Type  | Description                                     | Example                                                      |
 |----------------|-------|-------------------------------------------------|--------------------------------------------------------------|
-| "sim_advance"  | float | This value is the **fraction of an orbit**<br>    | `"sim_advance": 0.01`, particles are added every 1/100 orbit.|
-|                |       | at which particles get added to the simulation. |         |
+| "sim_advance"  | float | This value is the **fraction of an orbit** at which particles get added to the simulation.    | `"sim_advance": 0.01`, particles are added every 1/100 orbit.|
+|                |       |  |         |
 
 
 
