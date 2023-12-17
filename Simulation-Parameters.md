@@ -104,3 +104,8 @@ An entry to the file may look like this:
 | `"beta"`              | float | Radiation pressure beta defined as beta = F_rad/F_grav. A value > 1 means radiative forces are more imporant than gravity. Significant for (Ultra-) Hot Jupiter systems.                                                                     |
 | `"shielded_lifetime"` | float | If `"radiation_pressure_shield"` has been set to _True_ in the **integration specifics**, particles inside the shadow of the planet will have their lifetime increased to this value (in seconds).                                           |
 
+> [!IMPORTANT]  
+> Any chemical species has first to be implemented. Currently supported are: Na, H, H2, O, O2, NaCl, SO2, CO2, K.
+
+> [!TIP]
+> You can also add multiple species with the same chemical symbol, but different in at least one other parameter.
